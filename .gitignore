@@ -1,2 +1,4 @@
 .*.swp
 *.pyc
+config.bat
+node_modules
